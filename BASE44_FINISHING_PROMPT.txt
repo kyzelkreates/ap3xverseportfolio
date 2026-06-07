@@ -1,0 +1,246 @@
+⛔ STRICT BASE44 / MANUS / SUPER AGENT ENFORCEMENT RULES — READ FIRST
+
+MODE:
+FIX-ONLY BUILD COMPILER MODE
+PORTFOLIO COMPLETION + POLISH ONLY
+NO FULL REBUILD
+NO DESTRUCTIVE REFACTOR
+NO FEATURE DRIFT
+NO DUPLICATE ROUTES
+NO DUPLICATE COMPONENT SYSTEMS
+NO REMOVING EXISTING CONTENT
+NO REMOVING CONTACT DETAILS
+NO REMOVING 4P3X / KYZEL KREATES™ BRANDING
+NO HARD-CODED BACKEND SECRETS
+NO FAKE COMPLETION CLAIMS
+VALIDATE BEFORE AND AFTER EVERY CHANGE
+STOP IF REQUIRED FILES ARE MISSING
+
+PROJECT:
+4P3X Verse™ Portfolio
+4P3X Intelligent AI™ Created by Kyzel Kreates™
+
+CURRENT STATUS:
+A React/Vite portfolio base has been provided with the core site bones already created:
+- Futuristic homepage shell
+- Hero section
+- Architecture/concept section
+- Personal founder story section
+- 10 selected live project demos
+- Investor / grant / partner page section
+- Embedded AI portfolio agent UI placeholder
+- Contact details
+- Responsive CSS
+- Project data stored in src/data/projects.js
+- Core copy stored in src/data/copy.js
+
+MISSION:
+Finish this into a mind-blowing, professional, investor-ready, grant-ready, mobile-perfect 4P3X Verse™ portfolio without breaking the existing structure.
+
+CORE MESSAGE TO PRESERVE:
+The top/base site is the reusable refactorable base architecture.
+The other 10 systems are live hosted functional demos.
+Each demo can become a fully working real product by switching off Demo Mode and connecting a backend such as Supabase, Firebase or another suitable backend.
+Demo Mode shows the product. Live Mode runs the product.
+The portfolio only shows 10 selected projects from a wider set of ideas and product directions.
+Do not make this sound arrogant. Make it sound professional, technically aware and commercially credible.
+
+FOUNDER POSITIONING TO PRESERVE:
+Ciaran / Kyzel Kreates™ is neurodivergent and thinks in connected systems.
+He does not always enjoy crowded environments, but this is not a weakness; position it professionally as deep-focus system thinking, high pattern recognition and independent build strength.
+He had difficulty explaining large connected project ideas in simple terms, so he built 4P3X Intelligent AI™ to help translate his architecture, workflows and project logic into clear explanations for investors, partners, employers and non-technical people.
+His brain works like a whole development team: architecture, workflows, user logic, validation, product direction and build sequencing all running together.
+He can take a messy idea, organise it into a system, split it into controlled runs, and reach a working prototype quickly — often around 24 hours for a credible prototype and around a week for a strong functional demo when focused.
+He can manage multiple builds in parallel because he works through modular architecture, controlled runs, validation gates and reusable components.
+He has only been doing this for around 4 months, so present the progress as unusually fast learning and strong technical acceleration, not as an overclaim.
+
+VISUAL DIRECTION:
+Use a futuristic, premium, dark, neon, metallic style inspired by docs/mobile-reference-screenshot.png.
+Black/dark background.
+Metallic gold, metallic silver, cyan, green and purple accents.
+Keep the current tunnel / grid / AI systems feeling.
+Make mobile look excellent first, then desktop.
+All text must sit cleanly inside cards.
+No overlapping text.
+No cramped boxes.
+All sections must start at the top when linked.
+All project cards must be aligned.
+
+REQUIRED PAGES / SECTIONS:
+1. Home / Hero
+2. What is the 4P3X Verse™?
+3. The reusable modular base architecture
+4. Demo Mode vs Live Mode explanation
+5. Founder / how I build / neurodivergent systems thinking
+6. Selected 10 live project demos
+7. Individual page or deep section for each project with:
+   - Project name
+   - Live link
+   - What it does
+   - Who it is for
+   - Why it matters
+   - Tech stack / technical structure
+   - Screenshot gallery
+   - Demo Mode / Live Mode conversion explanation
+   - What it can become as a real product
+   - Investor/funder relevance
+8. Investor / partner / funding page
+9. Grant-ready impact section
+10. Embedded 4P3X Intelligent AI™ Portfolio Agent section
+11. Contact section with:
+   - Phone: 07513621668
+   - Email: kyzelkreates@gmail.com
+
+PROJECTS TO INCLUDE EXACTLY:
+
+1. 4P3X Intelligent AI™ Created by Kyzel Kreates™
+Base core refactorable project
+https://basev0.vercel.app/
+
+2. TherapyLink™ Powered by 4P3X Intelligent AI™ Created by Kyzel Kreates™
+https://therapylinkos.vercel.app/4p3x_carelink/ap3x/demo/index.html
+
+3. AutoSkill OS™ Powered by 4P3X Intelligent AI™ Created by Kyzel Kreates™
+https://autoskillos.vercel.app/ap3x/demo/index.html
+
+4. Big V’s Best Routes Fleet OS™ Powered by 4P3X Intelligent AI™ Created by Kyzel Kreates™
+https://bigvsfleetos.vercel.app/
+
+5. ResponseLink OS™ Powered by 4P3X Intelligent AI™ Created by Kyzel Kreates™
+https://responselinkosv1.vercel.app/
+
+6. CareerLink OS™ Powered by 4P3X Intelligent AI™ Created by Kyzel Kreates™
+https://4p3xaiclos.vercel.app/
+
+7. Recharge Burnout Recovery™ Powered by 4P3X Intelligent AI™ Created by Kyzel Kreates™
+https://burnout-mh.vercel.app/ap3x/companion/index.html
+
+8. Four Paws Training and Enrichment Academy™ Powered by 4P3X Intelligent AI™ Created by Kyzel Kreates™
+https://fourpawsdemo.vercel.app/ap3x/demo/index.html#deploy
+
+9. Quantum Compliance OS™ Powered by 4P3X Intelligent AI™ Created by Kyzel Kreates™
+https://4p3xaiqc.netlify.app/
+
+10. TrustSheild OS™ Powered by 4P3X Intelligent AI™ Created by Kyzel Kreates™
+https://4p3xaitsos.netlify.app/#/welcome
+
+EMBEDDED AI AGENT REQUIREMENTS:
+Add or wire an embedded AI portfolio explainer that can answer questions about:
+- Ciaran / Kyzel Kreates™
+- 4P3X Verse™
+- The reusable modular base architecture
+- Demo Mode vs Live Mode
+- Each of the 10 selected projects
+- What each project can become
+- Tech stack and architecture
+- Why investors or funders should care
+- How the projects are related
+- How fast the idea-to-prototype process is
+- Why the portfolio only shows 10 selected demos
+- Grant-ready and public-benefit angles
+
+AI AGENT SAFETY:
+Do not expose backend-only API keys.
+Do not hardcode OpenAI/Groq/Anthropic/private keys in frontend.
+If an API key is needed, create safe environment instructions only.
+The AI must not claim the products are already fully production-deployed unless Live Mode has been connected to a real backend.
+It must say demos are backend-ready / live-convertible, not falsely claim real client operations.
+
+SCREENSHOT REQUIREMENTS:
+Visit or preview each live URL.
+Capture at least:
+- Homepage / intro screen
+- Main dashboard or main app screen
+- PWA/mobile screen where relevant
+Add screenshots to each project section.
+If screenshot capture is not possible, leave a clearly labelled placeholder and report which screenshots could not be captured.
+
+INVESTOR PAGE COPY REQUIREMENTS:
+Explain that Ciaran is open to:
+- Investment
+- Funding
+- Grants
+- Sector partners
+- Technical partners
+- A company already operating in one of the sectors
+- Job/role opportunities where the architecture and build speed are valued
+
+Do not say “I invented a completely new technology and nothing like it exists.”
+Use professional wording:
+“I have developed a distinctive modular AI-assisted product architecture: one reusable base system capable of being refactored into multiple sector-ready products with dashboards, installable PWAs, demo/live mode switching, AI guidance layers and backend-ready expansion.”
+
+GRANT-READY WORDING:
+Highlight public-benefit potential across:
+- Training and skills
+- Wellbeing and recovery
+- Care and community response
+- Safer fleet/route planning
+- Compliance and evidence capture
+- Employability support
+- Local business tools
+- Crisis/reputation response
+- Accessible AI-assisted explanation and communication
+
+TECHNICAL ARCHITECTURE SECTION MUST EXPLAIN:
+- React/front-end modular architecture
+- Dashboard + PWA pattern
+- Config-driven content
+- Reusable components
+- Demo/live data separation
+- Backend-ready connection pathway
+- Supabase/Firebase/custom backend options
+- AI guidance / project explanation layer
+- Controlled refactoring approach
+- Validation gates and run-based build process
+- Potential for thousands of sector applications
+
+RESPONSIVE QA REQUIREMENTS:
+Test and fix all major widths:
+- 320px
+- 375px
+- 390px
+- 414px
+- 768px
+- 1024px
+- 1280px
+- 1440px+
+Check:
+- No horizontal scrolling
+- Text inside boxes
+- Buttons aligned
+- Cards equal enough to look premium
+- Header usable on mobile
+- Anchor links start cleanly at top
+- Images responsive
+- AI agent section usable on mobile
+- Contact buttons work
+- Live demo links open externally
+
+ACCEPTANCE TESTS:
+The site must clearly explain:
+- What 4P3X Verse™ is
+- Why the base is refactorable
+- Why 10 demos were selected
+- How demos become live products
+- What Ciaran’s skills are
+- Why his neurodivergent systems thinking is a strength
+- How he can manage multiple builds
+- Why investors, partners, funders or employers should care
+- How to contact him
+
+ROLLBACK:
+Before major edits, preserve the current file.
+If a change breaks layout, revert that file only and apply a smaller fix.
+Do not regenerate the entire app.
+
+FINAL OUTPUT REQUIRED FROM BASE44:
+1. Confirm files changed.
+2. Confirm screenshots added or state exactly which could not be captured.
+3. Confirm responsive widths tested.
+4. Confirm build passes.
+5. Confirm no backend-only secrets added.
+6. Confirm contact links work.
+7. Confirm every live demo link works.
+8. Provide any remaining recommendations.
+
+Directive 1: Adapt the skill set to the task. Include full folder structure, program code, logic code, transition code, UI logic, UI code, and HTML/JSX where required. Preserve SSOT, prevent feature creep, and protect working systems.
